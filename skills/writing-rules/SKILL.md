@@ -121,7 +121,9 @@ Do not repeat what the code already describes. Elements, attributes, properties 
 are useless repetition and should be removed.
 
 A doc block must stand on its own: no "see the docs", no pointer to another file or a ticket, no reliance on the
-comment above it. Spec and RFC names are facts about behaviour and may stay.
+comment above it. Spec and RFC names, Ticket IDs or links to additional resources may stay for readers who want to
+learn more, but they are only additional info. The doc block must be useful without any access to this additional
+info.
 
 Avoid using markup (like markdown or HTML) in the doc block.
 
