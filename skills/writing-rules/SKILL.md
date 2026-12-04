@@ -46,6 +46,9 @@ Follow these general language guidelines.
 - **Concrete verbs, not vague pairs.** "asks and reports" says nothing. "Sends the request and shows the status" says
   it.
 - **One fact per sentence.** Three facts chained with "and … so … which" are three sentences.
+- **No stranded prepositions, no dropped "that".** "The endpoint a client transfers files through" makes the reader
+  wait for the last word. Start with the verb: "Transfers files to and from a client". If a relative clause is
+  necessary, keep "that" or "which", and keep the clause short.
 
 ## Updates
 
@@ -113,6 +116,8 @@ the parameter and return value descriptions.
 Purpose, not procedure. The summary line says what the thing is or does, from the view of its caller, in the words
 of the domain. It does not list the steps the code takes.  Ask "Why would someone call this?" and answer that question.
 One verb that names the effect ("Label", "Fill", "Check") is better than a chain of steps ("write X, then add Y to Z").
+Prefer a verb for the summary ("Transfers ...", "Checks ..."). A noun phrase is correct only when it needs no relative
+clause ("Signed token for one media transfer").
 
 Body paragraphs, if any, explain behaviour that is not obvious. A doc block should rarely have more than three lines
 beyond its summary.
